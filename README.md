@@ -11,5 +11,5 @@ All the projects available here are parts of my development as a student and pro
 - Figma
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=madushadhanushka&theme=tokyonight" alt="mystreak"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=MesmericLowi&theme=tokyonight" alt="mystreak"/>
 </div>
